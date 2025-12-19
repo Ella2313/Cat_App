@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Cat App</string>
+    <string name="title_activity_main">Cat App</string>
+    <string name="package_name">com.ella.catapp</string>
+    <string name="custom_url_scheme">com.ella.catapp</string>
+</resources>
